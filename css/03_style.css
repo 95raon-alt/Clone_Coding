@@ -132,6 +132,10 @@ main {
     color: #fff;
     padding: 20px 30px;
 }
+.sec02-item-button:hover {
+    background-color: #fff;
+    color: #000;
+}
 .section03 {
     background-color: rgb(131, 12, 0);
     color: #fff;
