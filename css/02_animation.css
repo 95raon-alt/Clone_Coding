@@ -5,7 +5,7 @@
         padding: 42px 64px; /* 기본 패딩 유지 */
     } 
     to {
-        background-color: #000000; /* 나중엔 검정 */
+        background-color: #111; /* 나중엔 검정 */
         padding: 14px 64px; /* 스크롤 내리면 상•하 패딩 14px로 줄어듦 */
         /* transition: 0.3s; */
     } 

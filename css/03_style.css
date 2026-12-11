@@ -236,7 +236,12 @@ footer {
 }
 .footer-logo img {
     height: 15px;
-    background-color: #000;
+}
+.footer-left-menu {
+    font-size: 11px;
+    display: flex;
+    gap: 14px;
+    padding: 20px 0px;
 }
 .footer-right {
     border: 1px solid red;
