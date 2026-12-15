@@ -1,6 +1,7 @@
 /* AOZ 프로젝트 기본 스타일 */
 body {background-color: #111;}
 strong {font-size: 42px;}
+span {color: #666;}
 
 /* 브라우저 기본값 초기화 */
 body {margin: 0; padding: 0;}
